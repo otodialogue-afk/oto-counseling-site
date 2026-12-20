@@ -67,6 +67,35 @@
     font-size: 15px;
     letter-spacing: 0.08em;
   }
+  .alt-contact-note{
+    text-align: center;
+    font-size: 13px;
+    color: var(--cream-muted);
+    margin: 28px 0 14px;
+  }
+  .contact-links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .contact-links a{
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 18px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 12px;
+    color: var(--cream-muted);
+  }
+  .contact-links svg{
+    width: 15px;
+    height: 15px;
+    fill: currentColor;
+    flex-shrink: 0;
+  }
 </style>
 </head>
 <body>
@@ -82,12 +111,23 @@
 
   <p style="text-align:center; font-size:14px; color:var(--cream-muted); margin-bottom:28px;">
     ご希望の日時を選んで、オンラインカウンセリングをご予約ください。
-    予約完了後、Google Meetのビデオ通話リンクが発行されます。<br>
-    ご予約の操作が難しい場合や、ご希望の予約枠が無い場合は、直接メールにてお問い合わせください。<br>
-    <a href="mailto:oto.dialogue@gmail.com">oto.dialogue@gmail.com</a>
+    予約完了後、Google Meetのビデオ通話リンクが発行されます。
   </p>
 
   <a href="https://calendar.app.google/NcqDH1u9fgHiKTAx5" class="cta-button" target="_blank" rel="noopener">予約カレンダーを開く</a>
+
+  <p class="alt-contact-note">ご予約の操作が難しい場合や、ご希望の予約枠が無い場合は、こちらから直接お問い合わせください</p>
+
+  <div class="contact-links">
+    <a href="https://lin.ee/p2b5tIf" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+      LINEでのお問い合わせ
+    </a>
+    <a href="mailto:oto.dialogue@gmail.com">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+      メールでのお問い合わせ
+    </a>
+  </div>
 </div>
 
 </body>
